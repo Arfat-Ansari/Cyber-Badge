@@ -1,8 +1,4 @@
-// ==============================================================
-// Cyber Blocks (Tetris) Arcade Game
-// Author: Arfat Ansari
-// Falling tetromino matrix with rotation and line clears
-// ==============================================================
+// Cyber Blocks falling tetromino game
 
 #ifndef TETRIS_H
 #define TETRIS_H

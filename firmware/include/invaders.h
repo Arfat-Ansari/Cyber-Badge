@@ -1,8 +1,4 @@
-// ==============================================================
-// Shenzhen Invaders Arcade Game
-// Author: Arfat Ansari
-// Classic space shooter written for the 1.69" IPS screen
-// ==============================================================
+// Shenzhen Invaders space shooter for 240x280 screen (Arfat)
 
 #ifndef INVADERS_H
 #define INVADERS_H
@@ -101,7 +97,7 @@ public:
             return;
         }
 
-        // 1. Player Movement (D-Pad Left / Right)
+        // move ship left and right
         if (input->isDown(PIN_BTN_LEFT)) {
             playerX -= PLAYER_SPEED;
             if (playerX < 0) playerX = 0;
@@ -111,7 +107,7 @@ public:
             if (playerX > SCREEN_W - PLAYER_W) playerX = SCREEN_W - PLAYER_W;
         }
 
-        // 2. Player Shooting (Button A)
+        // shoot laser on A
         if (input->justPressed(PIN_BTN_A) && !bullet.active) {
             bullet.x = playerX + (PLAYER_W / 2);
             bullet.y = playerY - 4;
@@ -119,7 +115,7 @@ public:
             SoundEngine::playLaser();
         }
 
-        // 3. Update Bullet
+        // move bullet and check alien hits
         if (bullet.active) {
             bullet.y -= 7;
             if (bullet.y < 28) {

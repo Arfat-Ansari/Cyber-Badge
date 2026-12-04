@@ -1,8 +1,4 @@
-// ==============================================================
-// 8-bit Buzzer Sound Effects
-// Author: Arfat Ansari
-// Uses simple ESP32 tone() on the piezo pin for retro chiptunes
-// ==============================================================
+// Buzzer chiptune sound effects using tone()
 
 #ifndef AUDIO_H
 #define AUDIO_H

@@ -1,8 +1,4 @@
-// ==============================================================
-// Flappy Cyber-Drone Arcade Game
-// Author: Arfat Ansari
-// Single-button physics flight tapping through neon obstacles
-// ==============================================================
+// Flappy Drone one-button flight game
 
 #ifndef FLAPPY_H
 #define FLAPPY_H

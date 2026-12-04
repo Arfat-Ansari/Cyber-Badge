@@ -1,9 +1,4 @@
-// ==============================================================
-// 6-Button Tactile Input & Debouncing
-// Author: Arfat Ansari
-// Handles the 4-way D-pad (Up/Down/Left/Right) and A/B buttons
-// Buttons are wired active-low with the ESP32 internal pullups
-// ==============================================================
+// D-pad + A/B button reader with debounce (active low, internal pullup)
 
 #ifndef INPUT_H
 #define INPUT_H

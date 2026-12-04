@@ -1,8 +1,4 @@
-// ==============================================================
-// ESP-NOW Wireless Telemetry Broadcast
-// Author: Arfat Ansari
-// Broadcasts badge stats (battery, game, handle) to nearby docks
-// ==============================================================
+// ESP-NOW telemetry packet sender
 
 #ifndef TELEMETRY_H
 #define TELEMETRY_H

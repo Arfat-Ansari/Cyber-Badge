@@ -1,16 +1,7 @@
-// ==============================================================
-// Hardware Pinout Definitions
-// Author: Arfat Ansari
-// Target: ESP32-S3-WROOM-1 on custom 2-layer PCB
-// ==============================================================
+// Badge GPIO pins for ESP32-S3-WROOM-1
 
 #ifndef PINS_H
 #define PINS_H
-
-// ==========================================
-// Shenzhen Explorer Cyber-Badge Pinout
-// Microcontroller: ESP32-S3-WROOM-1
-// ==========================================
 
 // Display SPI (1.69" 240x280 IPS ST7789)
 #define PIN_LCD_SCL     12  // SPI Clock (SCK)

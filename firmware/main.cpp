@@ -1,9 +1,5 @@
-// ==============================================================
-// Shenzhen Explorer Cyber-Badge Firmware
-// Author: Arfat Ansari
-// Built for Hack Club Fallen & Maker Faire Shenzhen 2026
-// Hardware: ESP32-S3 + 1.69" ST7789 IPS LCD + 6 Buttons + Buzzer
-// ==============================================================
+// Shenzhen Explorer Cyber-Badge firmware (Arfat Ansari)
+// ESP32-S3 + 1.69" ST7789 IPS + 6 buttons + buzzer
 
 #include <Arduino.h>
 #include <TFT_eSPI.h>

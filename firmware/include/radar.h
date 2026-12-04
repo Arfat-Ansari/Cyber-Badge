@@ -1,9 +1,4 @@
-// ==============================================================
-// 2.4GHz RF Scanner & ESP-NOW Badge Radar
-// Author: Arfat Ansari
-// Scans Wi-Fi channels and shows local beacon density on the LCD
-// Also broadcasts our badge ID over ESP-NOW for social handshakes
-// ==============================================================
+// 2.4GHz Wi-Fi channel scanner + ESP-NOW badge ping radar
 
 #ifndef RADAR_H
 #define RADAR_H

@@ -1,8 +1,4 @@
-// ==============================================================
-// Highway Racer Arcade Game
-// Author: Arfat Ansari
-// Top-down highway dodging traffic cars with scrolling road
-// ==============================================================
+// Highway Racer top-down traffic game
 
 #ifndef RACER_H
 #define RACER_H
